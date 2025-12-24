@@ -1,0 +1,27 @@
+# Thư viện cốt lõi AI
+torch
+torchvision
+torchaudio
+
+# Diffusion & Transformers
+diffusers
+transformers
+accelerate
+peft==0.17.1
+bitsandbytes
+
+# Xử lý khuôn mặt và hình ảnh
+insightface
+onnxruntime-gpu
+opencv-python
+
+# Bổ trợ tính toán và hiển thị
+timm
+einops
+scikit-learn
+matplotlib
+
+# Đồng bộ phiên bản (Tránh lỗi Dimension/Protobuf)
+numpy==1.26.4
+scipy<1.15.0
+protobuf<4.21.0
